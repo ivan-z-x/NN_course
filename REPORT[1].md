@@ -37,7 +37,7 @@ $$z = 0{,}8 - 0{,}3 + 1{,}5 - 0{,}2 = 1{,}8, \qquad a = \max(0;\ 1{,}8) = 1{,}8.
 
 Начнём с функции потерь. Для средней кросс-энтропии по батчу градиент по логитам равен
 
-$$\frac{\partial L}{\partial \text{logits}} = \frac{1}{B}\bigl(\mathrm{softmax}(\text{logits}) - \text{one\_hot}(y)\bigr).$$
+$$\frac{\partial L}{\partial \text{logits}} = \frac{1}{B}\bigl(\mathrm{softmax}(\text{logits}) - \text{one-hot}(y)\bigr).$$
 
 Деление на $B$ выполняется только здесь, в `softmax_cross_entropy`. Дальше по сети оно переносится автоматически, поэтому в слоях повторно не делим.
 
