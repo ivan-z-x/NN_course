@@ -90,7 +90,7 @@ python -m unittest tests.test_loss -v
 2. Заполните `train_epoch` в [`training.py`](mnist_numpy/training.py). Перемешайте индексы через переданный `rng` и берите изображения и метки по одним и тем же индексам. Для каждого мини-батча выполните прямой проход, расчёт потерь, обратный проход и шаг градиентного спуска. Учтите последний батч, даже если он короче остальных.
 3. Усредните потери эпохи по объектам. Градиент из `softmax_cross_entropy` уже относится к средней потере батча, поэтому деление на размер батча учитывается в нём один раз.
 
-```bash
+python -m mnist_numpy.data --split test --index `.
 python -m unittest tests.test_model tests.test_training -v
 python -m unittest discover -v
 python train.py --epochs 2 --limit-train 1024 --run-dir runs/quick
